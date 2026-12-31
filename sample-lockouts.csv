@@ -1,0 +1,9 @@
+username,lockout_time,workstation,failed_attempts
+ali.ahmed,2026-11-22 08:05,WS-014,5
+sara.khan,2026-11-22 08:20,WS-021,7
+ali.ahmed,2026-11-22 09:10,WS-014,4
+usman.tariq,2026-11-22 09:40,WS-007,3
+ali.ahmed,2026-11-22 10:15,WS-014,6
+hina.raza,2026-11-22 10:30,WS-033,8
+sara.khan,2026-11-22 11:00,WS-021,5
+bilal.hussain,2026-11-22 11:20,WS-009,2
